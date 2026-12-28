@@ -1,8 +1,10 @@
 # Mahmur
 
-Uyandığından emin olmak isteyen bir alarm. Android için, ücretsiz.
+Uyandığından emin olmak isteyen bir alarm. Ücretsiz deneme sürümü.
 
-**[Mahmur.apk dosyasını indir](https://github.com/ugursarac/mahmur/releases/latest/download/Mahmur.apk)** (66 MB, Android 8 ve üstü)
+**[Telefonuna yükle: ugursarac.github.io/mahmur](https://ugursarac.github.io/mahmur/)** (iPhone ve Android)
+
+Android için doğrudan: **[Mahmur.apk dosyasını indir](https://github.com/ugursarac/mahmur/releases/latest/download/Mahmur.apk)** (66 MB, Android 8 ve üstü)
 
 ## Neler var
 
@@ -13,7 +15,7 @@ Uyandığından emin olmak isteyen bir alarm. Android için, ücretsiz.
 
 Uygulamanın internet izni yok. Alarmların ve kayıtların telefonunda kalır.
 
-## Kurulum
+## Android'e kurulum
 
 1. Telefonunda yukarıdaki linkten APK'yı indir.
 2. İndirilen dosyaya dokun. Android "bilinmeyen kaynak" uyarısı verirse tarayıcına yükleme izni ver.
@@ -25,4 +27,4 @@ Uygulamanın internet izni yok. Alarmların ve kayıtların telefonunda kalır.
 - Bu bir ilk sürüm. Kendi telefonunda çaldığını görene kadar yedek bir alarm da kur.
 - Uyku ve horlama takibi henüz yok. Uyku sekmesindeki geceler örnektir.
 - Güncellemeler otomatik gelmez, yeni sürümü buradan indirirsin.
-- iPhone'da çalışmaz.
+- iPhone'da alarm yalnızca gece saati ekranda açıkken çalar. Telefon kilitlenirse çalmaz.
